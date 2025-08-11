@@ -1,0 +1,9 @@
+package component:google-fetcher@1.0.0;
+
+world google-fetcher {
+    import wasi:io/streams@0.2.0;
+    import wasi:io/poll@0.2.0;
+    import wasi:sockets/network@0.2.0;
+    import wasi:sockets/tcp@0.2.0;
+    import wasi:clocks/monotonic-clock@0.2.0;
+}
